@@ -7,12 +7,14 @@
 </head>
 <body>
     <?php
-        $variable = 53;
-        $variable2 = 545;
-        $suma = $variable + $variable2;
+        $dni = 12345678;
 
+        $calc = $dni % 23;
 
-        echo ("<h1>$suma</h1>");
+        if($calc == 14){
+
+        echo ("<h1>Tu letra del DNI es la Z</h1>");
+        }
     ?>
 </body>
 </html>
