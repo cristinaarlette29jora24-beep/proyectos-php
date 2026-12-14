@@ -7,9 +7,12 @@
 </head>
 <body>
     <?php
-        $variable = "Hola ASIR 2";
+        $variable = 53;
+        $variable2 = 545;
+        $suma = $variable + $variable2;
 
-        echo ("<h1>$variable</h1>");
+
+        echo ("<h1>$suma</h1>");
     ?>
 </body>
 </html>
