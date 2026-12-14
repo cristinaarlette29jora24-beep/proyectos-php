@@ -7,7 +7,7 @@
 </head>
 <body>
     <?php
-        $dni = 12345678;
+        $calc = 12345678;
 
         $calc = $dni % 23;
 
